@@ -1,0 +1,1 @@
+These are absurd, needlessly offensive robots I made when I was twelve. I regret making them, but I’m archiving them for posterity. They spit out random phrases I do not agree with—this is purely historical/experimental. Do not take them seriously. This was the first thing I ever coded.
